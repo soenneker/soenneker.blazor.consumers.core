@@ -45,7 +45,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.ApiClient" Version="11.0.3421" />
+        <PackageReference Include="Soenneker.Blazor.ApiClient" Version="11.0.3423" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
